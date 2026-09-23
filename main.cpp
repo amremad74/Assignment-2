@@ -15,5 +15,5 @@ int main()
         }
     }
     i1.saveImage("i2.png");
-    cout<<"Hello<World\n";
+    cout<<"HelloooooWorld\n";
 }
