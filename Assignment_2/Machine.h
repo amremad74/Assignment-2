@@ -7,6 +7,9 @@
 #include "Register.h"
 #include "Memory.h"
 #include "Screen.h"
+#include <string>
+#include <iostream>
+
 class Machine
 {
 private:
@@ -17,34 +20,15 @@ private:
     bool halted= false;
 
 public:
-    void Set_PC(uint16_t address)
-    {
-        pc=address;
-    };
-    void Increment_PC()
-    {
-        pc+=2;
-    };
-    uint16_t &Get_PC() const
-    {
-        return pc;
-    };
-    Memory &Get_memory() const
-    {
-        return memory;
-    }
-    Register &Get_register() const
-    {
-        return registers;
-    }
-    Screen &Get_screen() const
-    {
-        return screen;
-    }
-    void Halt()
-    {
-        halted=true;
-    };
+    void Set_PC(uint16_t address);
+    uint16_t Get_PC() ;
+    void Increment_PC();
+    Memory &Get_Memory() ;
+    Register &Get_Register() ;
+    Screen &Get_Screen() ;
+    void Reset();
+    bool Load_Program(std::string &file_name);
+    void Halt();
     void Run();
 };
 
