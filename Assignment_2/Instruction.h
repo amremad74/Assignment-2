@@ -1,13 +1,9 @@
-//
-// Created by asus on 11/9/2026.
-//
+#ifndef ASSIGNMENT_2_INSTRUCTION_H
+#define ASSIGNMENT_2_INSTRUCTION_H
 #include<iostream>
 #include<cstdint>
 #include<memory>
-#ifndef ASSIGNMENT_2_INSTRUCTION_H
-#define ASSIGNMENT_2_INSTRUCTION_H
 
-#endif //ASSIGNMENT_2_INSTRUCTION_H
 class Machine;
 
 class Instruction {
@@ -28,3 +24,4 @@ public:
     virtual void execute(Machine& m)=0;
 };
 std::unique_ptr<Instruction> createInstruction(uint8_t opcode);
+#endif
