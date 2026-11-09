@@ -1,5 +1,5 @@
-#include <iomanip>
 #include <iostream>
+#include <iomanip>
 #include <string>
 #include "Machine.h"
 using namespace std;
