@@ -2,10 +2,10 @@
 #include "Machine.h"
 
 void Jump::execute(Machine& m) {
-    if (opcode() != 0xB)
+    if (opcode != 0xB)
         return;
 
     
-    if (m.readRegister(regR()) == m.readRegister(0))
-        m.setPC(operandXY());
+    if (m.Get_Register().read(n2) == m.Get_Register().read(0))
+        m.Set_PC((n3<<4)|n4);
 }

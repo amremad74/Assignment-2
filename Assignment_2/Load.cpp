@@ -2,16 +2,16 @@
 #include "Machine.h"
 
 void Load::execute(Machine& m) {
-    const uint8_t destination = regR();
-    const uint8_t addressOrValue = operandXY();
+    const uint8_t destination = n2;
+    const uint8_t addressOrValue = (n3<<4)|n4;
 
-    switch (opcode()) {
+    switch (opcode) {
     case 0x1:
-        m.writeRegister(destination, m.readMemory(addressOrValue));
+        m.Get_Register().write(destination, m.Get_Memory().read(addressOrValue));
         break;
 
     case 0x2:
-        m.writeRegister(destination, addressOrValue);
+        m.Get_Register().write(destination, addressOrValue);
         break;
 
     default:

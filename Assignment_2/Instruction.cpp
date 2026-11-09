@@ -1,27 +1,13 @@
 #include "Instruction.h"
 #include "Machine.h"
-#include "load.h"
-#include "store.h"
+#include "Load.h"
+#include "Store.h"
 #include "Add.h"
-#include "Halt.h"
 #include "Logic.h"
 #include "Rotate.h"
 #include "Jump.h"
 #include "Stop.h"
-
-class Move : public Instruction {
-public:
-    bool validate() const override {
-        return n2==0;
-    }
-};
-
-class Halt : public Instruction {
-public:
-    bool validate() const override {
-        return n2==0 && n3==0 && n4==0;
-    }
-};
+#include "Move.h"
 
 
 void Instruction::fetch(Machine& m) {

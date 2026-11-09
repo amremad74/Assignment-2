@@ -23,9 +23,9 @@ public:
     void Set_PC(uint16_t address);
     uint16_t Get_PC() ;
     void Increment_PC();
-    Memory Get_Memory() ;
-    Register Get_Register() ;
-    Screen Get_Screen() ;
+    Memory &Get_Memory() ;
+    Register &Get_Register() ;
+    Screen &Get_Screen() ;
     void Reset();
     bool Load_Program(std::string &file_name);
     void Stop();

@@ -2,12 +2,12 @@
 #include "Machine.h"
 
 void Rotate::execute(Machine& m) {
-    if (opcode() != 0xA)
+    if (opcode != 0xA)
         return;
 
-    const uint8_t registerIndex = regR();
-    const uint8_t count = regT();
-    uint8_t value = m.readRegister(registerIndex);
+    const uint8_t registerIndex = n2;
+    const uint8_t count = n4;
+    uint8_t value = m.Get_Register().read(registerIndex);
 
     for (uint8_t i = 0; i < count; ++i) {
         const uint8_t leastSignificantBit = static_cast<uint8_t>(value & 0x01);
@@ -16,5 +16,5 @@ void Rotate::execute(Machine& m) {
             value = static_cast<uint8_t>(value | 0x80);
     }
 
-    m.writeRegister(registerIndex, value);
+    m.Get_Register().write(registerIndex, value);
 }

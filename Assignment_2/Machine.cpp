@@ -16,13 +16,13 @@ void Machine::  Increment_PC()
 uint16_t  Machine:: Get_PC()
 {return pc;}
 
-Memory  Machine:: Get_Memory()
+Memory & Machine:: Get_Memory()
 {return memory;}
 
-Register  Machine:: Get_Register()
+Register & Machine:: Get_Register()
 {return registers;}
 
-Screen  Machine:: Get_Screen()
+Screen &  Machine:: Get_Screen()
 {return screen;}
 
 void  Machine:: Stop()

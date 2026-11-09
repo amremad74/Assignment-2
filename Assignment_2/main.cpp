@@ -5,13 +5,13 @@
 using namespace std;
 void Print_Choices()
 {
-    cout<<"\n===== Vole Machine Program =====\n";
-    cout<<"\n===== [1] Load program from file \n";
-    cout<<"\n===== [2] Run Program\n";
-    cout<<"\n===== [3] Show registers\n";
-    cout<<"\n===== [4] Show memory\n";
-    cout<<"\n===== [5] Reset machine\n";
-    cout<<"\n===== [0] Exit Program\n";
+    cout<<"\n===== Vole Machine Program =====\n\n";
+    cout<<"[1] Load program from file \n";
+    cout<<"[2] Run Program\n";
+    cout<<"[3] Show registers\n";
+    cout<<"[4] Show memory\n";
+    cout<<"[5] Reset machine\n";
+    cout<<"[0] Exit Program\n";
     cout<<"\n Choice : \n";
 }
 int main()
